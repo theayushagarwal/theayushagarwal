@@ -8,10 +8,12 @@
 
 ### Selected Systems
 
-- **[Carrel](https://theayush.pages.dev/projects/carrel)** — Local-first CRDT collaborative LaTeX workspace (Yjs + WebSockets + 4-slot scrypt rate limiting)
-- **[AegisFlow](https://theayush.pages.dev/projects/aegisflow)** — Bayesian HMM cluster scheduler & failure-aware orchestration engine
-- **[Chronosync](https://theayush.pages.dev/projects/chronosync)** — Playwright visual regression & deterministic DOM diff studio
+- **[Carrel](https://theayush.pages.dev/projects/carrel)** — Real-time collaborative code & notes workspace (Yjs CRDT + WebSockets + 4-slot scrypt limiter)
+- **[AegisFlow](https://theayush.pages.dev/projects/aegisflow)** — Bayesian HMM cluster scheduler & failure-aware orchestration engine (`99.58%` state accuracy, `-87%` deadline misses)
+- **[Chronosync](https://theayush.pages.dev/projects/chronosync)** — Playwright visual regression & change detection studio with 4-layer noise suppression
 - **[Vurlo](https://theayush.pages.dev/projects/vurlo)** — Full-stack e-commerce SaaS (React 19, TanStack Start, Firebase, Razorpay)
+- **[Veltrix](https://theayush.pages.dev/projects/veltrix)** — Autonomous multi-model AI publishing pipeline (Gemini + Groq + Cerebras audit + Playwright rendering)
+- **[Vcentre](https://theayush.pages.dev/projects/vcentre)** — Competitor intelligence pipeline turning viral outliers into creative briefs via 10-provider LLM fallback
 
 ---
 
